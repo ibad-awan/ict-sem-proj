@@ -1,0 +1,7 @@
+pandas
+nltk
+spacy
+scikit-learn
+seaborn
+matplotlib
+jupyter
